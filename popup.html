@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>WA Sender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="header">
+    <h1>
+      <img src="icon.png" width="24" height="24" style="filter: brightness(0) invert(1);" />
+      WA Bulk Sender
+    </h1>
+  </div>
+
+  <div class="container">
+    <!-- Upload Zone -->
+    <div id="dropZone" class="upload-zone">
+      <div class="upload-icon">📂</div>
+      <div class="upload-text">
+        <strong>Click to upload</strong> or drag and drop<br />
+        Excel or CSV files (.xlsx, .xls, .csv)
+      </div>
+      <input type="file" id="fileInput" class="hidden-input" accept=".xlsx, .xls, .csv" />
+    </div>
+
+    <!-- Preview Section -->
+    <div id="previewSection" class="preview-section">
+      <div class="preview-header">
+        <span>Contacts Preview</span>
+        <span id="rowCount">0 rows</span>
+      </div>
+      <div class="data-table-wrapper">
+        <table class="data-table" id="dataTable">
+          <thead>
+            <!-- Headers generated dynamically -->
+          </thead>
+          <tbody>
+            <!-- Rows generated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Action Area -->
+    <div class="action-bar">
+      <button id="sendBtn" class="btn" disabled>
+        <span>🚀</span> Start Sending
+      </button>
+      <div id="statusMsg" class="success-message"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="xlsx.mini.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+
+</html>
